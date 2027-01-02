@@ -134,7 +134,7 @@ In addition to the topics below, it's also good to know the basic workings of th
 
 ### Git
 
-* [x] [Oh Shit, Git!?!](https://ohshitgit.com/) or for more detail, [Git Flight Rules](https://github.com/k88hudson/git-flight-rules) ⭐ 42,562 | 🐛 12 | 📅 2026-12-13 <!-- https://upload.wikimedia.org/wikipedia/commons/5/50/Fxemoji_u2049.svg -->
+* [x] [Oh Shit, Git!?!](https://ohshitgit.com/) or for more detail, [Git Flight Rules](https://github.com/k88hudson/git-flight-rules) ⭐ 42,564 | 🐛 13 | 📅 2026-12-13 <!-- https://upload.wikimedia.org/wikipedia/commons/5/50/Fxemoji_u2049.svg -->
 * [x] [Git Katas](https://github.com/eficode-academy/git-katas) ⭐ 1,700 | 🐛 66 | 🌐 Shell | 📅 2026-10-26
 * [x] [Oh My Git!](https://ohmygit.org/) or [Learn Git Branching](https://learngitbranching.js.org/) <!-- https://ohmygit.org/assets/images/oh-my-git.png -->
 * [x] [The Git Parable](https://youtube.com/watch?v=ANNboouhNHE) <!-- https://i.ytimg.com/vi/jm7QsI-nNjk/hqdefault.jpg -->
@@ -219,7 +219,7 @@ In addition to the topics below, it's also good to know the basic workings of th
   -->
 * **TypeScript:**
   <!-- https://github.com/itsdouges/awesome-typescript-ecosystem -->
-  * [ ] TypeScript libraries: [TS-Pattern](https://github.com/gvergnaud/ts-pattern) ⭐ 15,232 | 🐛 97 | 🌐 TypeScript | 📅 2027-01-01, [Zod](https://github.com/colinhacks/zod) ⭐ 44,810 | 🐛 190 | 🌐 TypeScript | 📅 2026-12-31, [type-fest](https://github.com/sindresorhus/type-fest) ⭐ 17,590 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-11, [Effect](https://effect.website/)
+  * [ ] TypeScript libraries: [TS-Pattern](https://github.com/gvergnaud/ts-pattern) ⭐ 15,232 | 🐛 99 | 🌐 TypeScript | 📅 2027-01-01, [Zod](https://github.com/colinhacks/zod) ⭐ 44,820 | 🐛 194 | 🌐 TypeScript | 📅 2027-01-02, [type-fest](https://github.com/sindresorhus/type-fest) ⭐ 17,590 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-11, [Effect](https://effect.website/)
   * [x] [Total TypeScript VS Code extension](https://www.totaltypescript.com/vscode-extension) <!-- https://mattpocock.gallerycdn.vsassets.io/extensions/mattpocock/ts-error-translator/0.10.1/1694612358825/Microsoft.VisualStudio.Services.Icons.Default -->
   * [x] [Total TypeScript essentials](https://www.totaltypescript.com/books/total-typescript-essentials/kickstart-your-typescript-setup) <!-- https://res.cloudinary.com/total-typescript/image/upload/v1676015688/core-volume_2x_wt7jnc.png -->
   * [ ] [The TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
@@ -286,7 +286,7 @@ See also [my GitHub star lists](https://github.com/fpsvogel?tab=stars) for handy
 ### Advanced Ruby
 
 * **Concurrency:**
-  * [ ] Explore gems: [async](https://github.com/socketry/async) ⭐ 2,459 | 🐛 35 | 🌐 Ruby | 📅 2026-12-09, [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby) ⭐ 5,833 | 🐛 75 | 🌐 Ruby | 📅 2026-12-13, [parallel](https://github.com/grosser/parallel) ⭐ 4,268 | 🐛 38 | 🌐 Ruby | 📅 2026-12-29
+  * [ ] Explore gems: [async](https://github.com/socketry/async) ⭐ 2,459 | 🐛 35 | 🌐 Ruby | 📅 2026-12-09, [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby) ⭐ 5,833 | 🐛 75 | 🌐 Ruby | 📅 2026-12-13, [parallel](https://github.com/grosser/parallel) ⭐ 4,268 | 🐛 37 | 🌐 Ruby | 📅 2027-01-01
   * [ ] [Jesse Storimer - Working with Ruby Threads](https://web.archive.org/web/20260809035820/https://workingwithruby.com) (available for [download](https://web.archive.org/web/20260715044340/https://workingwithruby.com/downloads))
   * [ ] [Ruby Concurrency: What Actually Happens](https://paolino.me/ruby-concurrency-what-actually-happens)
   * [ ] [JP Camara - series on concurrency, parallelism and asynchronous programming in Ruby](https://jpcamara.com/2024/06/04/your-ruby-programs.html)
@@ -380,26 +380,26 @@ Without further ado…
 
 * **Small codebases:** Less than 50k lines of Ruby code.
   * [github.com/maybe-finance/maybe](https://github.com/maybe-finance/maybe) ⚠️ Archived. 19k lines. *Personal finance app.*
-  * [github.com/huginn/huginn](https://github.com/huginn/huginn) ⭐ 50,970 | 🐛 694 | 🌐 Ruby | 📅 2027-01-01. 37k lines. *Web task automation.*
-  * [github.com/docusealco/docuseal](https://github.com/docusealco/docuseal) ⭐ 19,449 | 🐛 138 | 🌐 Ruby | 📅 2026-12-28. 15k lines. *Open source DocuSign alternative.*
-  * [github.com/lobsters/lobsters](https://github.com/lobsters/lobsters) ⭐ 4,888 | 🐛 230 | 🌐 Ruby | 📅 2026-12-30. 18k lines. *Hacker News clone.*
-  * [github.com/basecamp/once-campfire](https://github.com/basecamp/once-campfire) ⭐ 4,880 | 🐛 14 | 🌐 Ruby | 📅 2026-12-30. 6k lines. *Self-hosted chat application similar to Slack.*
-  * [github.com/TheOdinProject/theodinproject](https://github.com/TheOdinProject/theodinproject) ⭐ 4,727 | 🐛 40 | 🌐 Ruby | 📅 2027-01-01. 16k lines. *Main website for The Odin Project web development learning platform.*
+  * [github.com/huginn/huginn](https://github.com/huginn/huginn) ⭐ 50,984 | 🐛 700 | 🌐 Ruby | 📅 2027-01-01. 37k lines. *Web task automation.*
+  * [github.com/docusealco/docuseal](https://github.com/docusealco/docuseal) ⭐ 19,452 | 🐛 138 | 🌐 Ruby | 📅 2026-12-28. 15k lines. *Open source DocuSign alternative.*
+  * [github.com/lobsters/lobsters](https://github.com/lobsters/lobsters) ⭐ 4,888 | 🐛 231 | 🌐 Ruby | 📅 2026-12-30. 18k lines. *Hacker News clone.*
+  * [github.com/basecamp/once-campfire](https://github.com/basecamp/once-campfire) ⭐ 4,882 | 🐛 28 | 🌐 Ruby | 📅 2026-12-30. 6k lines. *Self-hosted chat application similar to Slack.*
+  * [github.com/TheOdinProject/theodinproject](https://github.com/TheOdinProject/theodinproject) ⭐ 4,727 | 🐛 39 | 🌐 Ruby | 📅 2027-01-02. 16k lines. *Main website for The Odin Project web development learning platform.*
   * [github.com/feedbin/feedbin](https://github.com/feedbin/feedbin) ⭐ 3,791 | 🐛 187 | 🌐 Ruby | 📅 2026-12-18. 31k lines. *RSS reader.*
   * [github.com/SpinaCMS/Spina](https://github.com/SpinaCMS/Spina) ⭐ 2,254 | 🐛 17 | 🌐 JavaScript | 📅 2026-10-02. 6k lines. *CMS (Content Management System).*
-  * [github.com/ifmeorg/ifme](https://github.com/ifmeorg/ifme) ⭐ 1,654 | 🐛 29 | 🌐 Ruby | 📅 2026-12-31. 21k lines. *Mental health communication web app to share experiences with loved ones.*
+  * [github.com/ifmeorg/ifme](https://github.com/ifmeorg/ifme) ⭐ 1,654 | 🐛 24 | 🌐 Ruby | 📅 2027-01-02. 21k lines. *Mental health communication web app to share experiences with loved ones.*
   * [github.com/codetriage/codetriage](https://github.com/codetriage/codetriage) ⭐ 1,480 | 🐛 105 | 🌐 Ruby | 📅 2027-01-01. 6k lines. *Issue tracker for open-source projects.*
-  * [github.com/CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) ⭐ 1,319 | 🐛 1,437 | 🌐 JavaScript | 📅 2026-12-31. 15k lines. *Digital logic circuit simulator. Has a Vue.js front end.*
+  * [github.com/CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) ⭐ 1,319 | 🐛 1,444 | 🌐 JavaScript | 📅 2026-12-31. 15k lines. *Digital logic circuit simulator. Has a Vue.js front end.*
   * [github.com/lookbook-hq/lookbook](https://github.com/lookbook-hq/lookbook) ⭐ 1,102 | 🐛 26 | 🌐 JavaScript | 📅 2027-01-01. 11k lines. *UI development environment for Rails apps.*
   * [github.com/eigenfocus/eigenfocus](https://github.com/eigenfocus/eigenfocus/) ⭐ 946 | 🐛 6 | 🌐 Ruby | 📅 2027-01-01. 5k lines. *Self-hosted project/time management app.*
   * [github.com/openSUSE/osem](https://github.com/openSUSE/osem) ⭐ 930 | 🐛 255 | 🌐 Ruby | 📅 2026-12-31. 24k lines. *Event management tool tailored to Free and Open Source Software conferences.*
-  * [github.com/AlchemyCMS/alchemy\_cms](https://github.com/AlchemyCMS/alchemy_cms) ⭐ 906 | 🐛 15 | 🌐 Ruby | 📅 2027-01-01. 37k lines. *CMS (Content Management System).*
+  * [github.com/AlchemyCMS/alchemy\_cms](https://github.com/AlchemyCMS/alchemy_cms) ⭐ 906 | 🐛 16 | 🌐 Ruby | 📅 2027-01-02. 37k lines. *CMS (Content Management System).*
   * [github.com/joemasilotti/railsdevs.com](https://github.com/joemasilotti/railsdevs.com) ⚠️ Archived. 14k lines. *The reverse job board for Ruby on Rails developers.*
-  * [github.com/rubyforgood/human-essentials](https://github.com/rubyforgood/human-essentials) ⭐ 606 | 🐛 57 | 🌐 Ruby | 📅 2027-01-01. 47k lines. *An inventory management system for essentials supply banks.*
-  * [github.com/rubyevents/rubyevents](https://github.com/rubyevents/rubyevents) ⭐ 570 | 🐛 98 | 🌐 Ruby | 📅 2026-12-31. 11k lines. *Index of Ruby events and videos.*
-  * [github.com/AllYourBot/hostedgpt](https://github.com/AllYourBot/hostedgpt) ⭐ 516 | 🐛 11 | 🌐 Ruby | 📅 2026-12-11. 16k lines. *Self-hosted ChatGPT alternative.*
+  * [github.com/rubyforgood/human-essentials](https://github.com/rubyforgood/human-essentials) ⭐ 606 | 🐛 58 | 🌐 Ruby | 📅 2027-01-01. 47k lines. *An inventory management system for essentials supply banks.*
+  * [github.com/rubyevents/rubyevents](https://github.com/rubyevents/rubyevents) ⭐ 570 | 🐛 98 | 🌐 Ruby | 📅 2027-01-02. 11k lines. *Index of Ruby events and videos.*
+  * [github.com/AllYourBot/hostedgpt](https://github.com/AllYourBot/hostedgpt) ⭐ 516 | 🐛 12 | 🌐 Ruby | 📅 2026-12-11. 16k lines. *Self-hosted ChatGPT alternative.*
   * [github.com/RailsEventStore/ecommerce](https://github.com/RailsEventStore/ecommerce) ⭐ 508 | 🐛 58 | 🌐 Ruby | 📅 2026-12-28. 17k lines. *Example app showing DDD (Domain-Driven Design), CQRS, and Event Sourcing.*
-  * [github.com/rubyforgood/casa](https://github.com/rubyforgood/casa) ⭐ 388 | 🐛 69 | 🌐 Ruby | 📅 2026-12-31. 44k lines. *Volunteer management system for the nonprofit CASA.*
+  * [github.com/rubyforgood/casa](https://github.com/rubyforgood/casa) ⭐ 389 | 🐛 133 | 🌐 Ruby | 📅 2027-01-02. 44k lines. *Volunteer management system for the nonprofit CASA.*
   * [github.com/thoughtbot/upcase](https://github.com/thoughtbot/upcase) ⭐ 339 | 🐛 19 | 🌐 Ruby | 📅 2026-02-10. 14k lines. *Learning platform for developers.*
   * [github.com/rauversion/rauversion](https://github.com/rauversion/rauversion) ⭐ 124 | 🐛 4 | 🌐 Ruby | 📅 2026-12-30. 20k lines. *Music platform.*
   * [github.com/chicago-tool-library/circulate](https://github.com/chicago-tool-library/circulate) ⭐ 121 | 🐛 200 | 🌐 Ruby | 📅 2026-12-31. 26k lines. *A lending library management system.*
@@ -412,23 +412,23 @@ Without further ado…
   * [github.com/demingfactor/calagator](https://github.com/demingfactor/calagator) ⭐ 7 | 🐛 0 | 🌐 Ruby | 📅 2024-03-26. 9k lines. *Community calendar platform.*
   * [once.com/writebook](https://once.com/writebook). 3k lines. *App for publishing books to the web.* <!-- https://once.com/assets/images/logo-writebook.png -->
 * **Larger codebases:** More than 50k lines of Ruby code.
-  * [github.com/mastodon/mastodon](https://github.com/mastodon/mastodon) ⭐ 50,998 | 🐛 4,803 | 🌐 Ruby | 📅 2027-01-01. 117k lines. *Like Twitter but self-hosted and federated.*
-  * [github.com/discourse/discourse](https://github.com/discourse/discourse) ⭐ 48,254 | 🐛 412 | 🌐 Ruby | 📅 2027-01-01. 514k lines. *Discussion forum platform. Has an Ember.js front end.*
-  * [github.com/chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 42,181 | 🐛 1,769 | 🌐 Ruby | 📅 2026-12-31. 74k lines. *Customer engagement suite. Has a Vue.js front end.*
-  * [github.com/forem/forem](https://github.com/forem/forem) ⭐ 22,863 | 🐛 231 | 🌐 Ruby | 📅 2027-01-01. 126k lines. *Powers the blogging site [dev.to](https://dev.to/). Uses Preact on the front end.*
-  * [github.com/opf/openproject](https://github.com/opf/openproject) ⭐ 18,704 | 🐛 400 | 🌐 Ruby | 📅 2027-01-01. 479k lines. *Project management software.*
-  * [github.com/antiwork/gumroad](https://github.com/antiwork/gumroad) ⭐ 10,348 | 🐛 28 | 🌐 Ruby | 📅 2027-01-01. 323k lines. *E-commerce platform.*
+  * [github.com/mastodon/mastodon](https://github.com/mastodon/mastodon) ⭐ 51,007 | 🐛 4,807 | 🌐 Ruby | 📅 2027-01-02. 117k lines. *Like Twitter but self-hosted and federated.*
+  * [github.com/discourse/discourse](https://github.com/discourse/discourse) ⭐ 48,259 | 🐛 413 | 🌐 Ruby | 📅 2027-01-02. 514k lines. *Discussion forum platform. Has an Ember.js front end.*
+  * [github.com/chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 42,244 | 🐛 1,771 | 🌐 Ruby | 📅 2026-12-31. 74k lines. *Customer engagement suite. Has a Vue.js front end.*
+  * [github.com/forem/forem](https://github.com/forem/forem) ⭐ 22,861 | 🐛 235 | 🌐 Ruby | 📅 2027-01-02. 126k lines. *Powers the blogging site [dev.to](https://dev.to/). Uses Preact on the front end.*
+  * [github.com/opf/openproject](https://github.com/opf/openproject) ⭐ 18,722 | 🐛 401 | 🌐 Ruby | 📅 2027-01-02. 479k lines. *Project management software.*
+  * [github.com/antiwork/gumroad](https://github.com/antiwork/gumroad) ⭐ 10,352 | 🐛 14 | 🌐 Ruby | 📅 2027-01-02. 323k lines. *E-commerce platform.*
   * [github.com/instructure/canvas-lms](https://github.com/instructure/canvas-lms) ⭐ 6,954 | 🐛 485 | 🌐 Ruby | 📅 2026-11-10. 891k lines. *A popular LMS (learning management system).*
-  * [github.com/zammad/zammad](https://github.com/zammad/zammad) ⭐ 6,242 | 🐛 518 | 🌐 Ruby | 📅 2026-12-31. 299k lines. *Helpdesk/customer support system.*
-  * [github.com/redmine/redmine](https://github.com/redmine/redmine) ⭐ 6,131 | 🐛 3 | 🌐 Ruby | 📅 2027-01-01. 118k lines. *Project management app.*
-  * [github.com/solidusio/solidus](https://github.com/solidusio/solidus) ⭐ 5,358 | 🐛 97 | 🌐 Ruby | 📅 2026-12-23. 98k lines. *E-commerce platform.*
-  * [github.com/rubygems/rubygems.org](https://github.com/rubygems/rubygems.org) ⭐ 2,447 | 🐛 118 | 🌐 Ruby | 📅 2027-01-01. 56k lines. *Where Ruby gems are hosted.*
-  * [github.com/decidim/decidim](https://github.com/decidim/decidim) ⭐ 1,881 | 🐛 420 | 🌐 Ruby | 📅 2027-01-01. 294k lines. *The participatory democracy framework.*
-  * [github.com/openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,313 | 🐛 613 | 🌐 Ruby | 📅 2027-01-01. 129k lines. *An online marketplace for local food.*
+  * [github.com/zammad/zammad](https://github.com/zammad/zammad) ⭐ 6,243 | 🐛 518 | 🌐 Ruby | 📅 2027-01-01. 299k lines. *Helpdesk/customer support system.*
+  * [github.com/redmine/redmine](https://github.com/redmine/redmine) ⭐ 6,131 | 🐛 3 | 🌐 Ruby | 📅 2027-01-02. 118k lines. *Project management app.*
+  * [github.com/solidusio/solidus](https://github.com/solidusio/solidus) ⭐ 5,358 | 🐛 98 | 🌐 Ruby | 📅 2026-12-23. 98k lines. *E-commerce platform.*
+  * [github.com/rubygems/rubygems.org](https://github.com/rubygems/rubygems.org) ⭐ 2,448 | 🐛 118 | 🌐 Ruby | 📅 2027-01-02. 56k lines. *Where Ruby gems are hosted.*
+  * [github.com/decidim/decidim](https://github.com/decidim/decidim) ⭐ 1,881 | 🐛 421 | 🌐 Ruby | 📅 2027-01-01. 294k lines. *The participatory democracy framework.*
+  * [github.com/openfoodfoundation/openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,314 | 🐛 607 | 🌐 Ruby | 📅 2027-01-02. 129k lines. *An online marketplace for local food.*
   * [github.com/alphagov/whitehall](https://github.com/alphagov/whitehall) ⭐ 1,052 | 🐛 42 | 🌐 Ruby | 📅 2027-01-01. 110k lines. *Publishes government content on [gov.uk](https://www.gov.uk/).*
-  * [github.com/WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) ⭐ 437 | 🐛 342 | 🌐 Ruby | 📅 2026-12-31. 59k lines. *Wikipedia course dashboard system. Has a React front end.*
+  * [github.com/WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) ⭐ 437 | 🐛 345 | 🌐 Ruby | 📅 2026-12-31. 59k lines. *Wikipedia course dashboard system. Has a React front end.*
   * [gitlab.com/gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab). 3 million lines. *Like GitHub but with CI/CD and DevOps features built in. Uses Vue.js on the front end. Has [docs on architecture](https://docs.gitlab.com/ee/development/architecture.html).* <!-- https://letslearnruby.com/images/gitlab.png -->
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
